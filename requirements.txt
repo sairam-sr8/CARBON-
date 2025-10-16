@@ -1,0 +1,14 @@
+streamlit>=1.28.0
+pandas>=2.0.0
+plotly>=5.15.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+reportlab>=4.0.0
+openpyxl>=3.1.0
+numpy>=1.24.0
+# NLP Libraries (Simplified for Python 3.13 compatibility)
+nltk>=3.8.1
+scikit-learn>=1.3.0
+wordcloud>=1.9.0
+# Alternative to textrank for Python 3.13 compatibility
+sumy>=0.11.0
